@@ -1,0 +1,8 @@
+[
+  { "titre": "Maquettes", "projet": "site", "stagiaire": "awa@stagemanager.com", "statut": "TERMINE", "echeanceJours": -5 },
+  { "titre": "Intégration de la page d’accueil", "projet": "site", "stagiaire": "awa@stagemanager.com", "statut": "EN_COURS", "echeanceJours": 5 },
+  { "titre": "Formulaire de contact", "projet": "site", "stagiaire": "moussa@stagemanager.com", "statut": "EN_ATTENTE_VALIDATION", "echeanceJours": 3,
+    "soumissionMessage": "Formulaire terminé, prêt pour relecture." },
+  { "titre": "Configuration de l’hébergement", "projet": "site", "stagiaire": "moussa@stagemanager.com", "statut": "A_FAIRE", "echeanceJours": 10 },
+  { "titre": "Écrans de connexion", "projet": "mobile", "stagiaire": "awa@stagemanager.com", "statut": "A_FAIRE", "echeanceJours": 15 }
+]

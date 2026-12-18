@@ -1,0 +1,6 @@
+[
+  { "ref": "site", "titre": "Site vitrine", "description": "Refonte du site de l’entreprise.",
+    "debutJours": -20, "limiteJours": 25, "stagiaires": ["awa@stagemanager.com", "moussa@stagemanager.com"] },
+  { "ref": "mobile", "titre": "Application mobile", "description": "Prototype de l’application interne.",
+    "debutJours": -5, "limiteJours": 50, "stagiaires": ["awa@stagemanager.com"] }
+]

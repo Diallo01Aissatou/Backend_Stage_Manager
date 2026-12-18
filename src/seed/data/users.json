@@ -1,0 +1,11 @@
+[
+  { "nom": "Admin", "prenom": "Super", "email": "admin@stagemanager.com", "password": "Admin123!", "role": "ADMIN" },
+  { "nom": "Diallo", "prenom": "Awa", "email": "awa@stagemanager.com", "password": "Stage123!", "role": "STAGIAIRE",
+    "telephone": "620000001", "debutJours": -30, "finJours": 60, "domaineFormation": "Développement web", "statut": "ACTIF" },
+  { "nom": "Camara", "prenom": "Moussa", "email": "moussa@stagemanager.com", "password": "Stage123!", "role": "STAGIAIRE",
+    "telephone": "620000002", "debutJours": -30, "finJours": 60, "domaineFormation": "Réseaux", "statut": "ACTIF" },
+  { "nom": "Bah", "prenom": "Fanta", "email": "fanta@stagemanager.com", "password": "Stage123!", "role": "STAGIAIRE",
+    "telephone": "620000003", "debutJours": -120, "finJours": -10, "domaineFormation": "Design UI", "statut": "TERMINE" },
+  { "nom": "Sow", "prenom": "Ibrahima", "email": "ibrahima@stagemanager.com", "password": "Stage123!", "role": "STAGIAIRE",
+    "telephone": "620000004", "debutJours": -20, "finJours": 70, "domaineFormation": "Data", "statut": "SUSPENDU" }
+]
